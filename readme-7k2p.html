@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ServeEazy Home Site: Readme</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap" style="padding:3rem 0;">
+  <h1>ServeEazy Home Site: Readme</h1>
+  <p class="note">Internal page. Noindexed and unlinked on purpose. This is the browser-rendered version of <code>README.md</code> in the repo.</p>
+
+  <h2>What This Is</h2>
+  <p>The detached marketing/SEO site for ServeEazy. Plain HTML/CSS, no build step, hosted on GitHub Pages at www.serve-eazy.com. The product, marketplace, and vendor storefronts live on the apex domain serve-eazy.com (Vercel, separate repo).</p>
+
+  <h2>Site Structure</h2>
+  <ul>
+    <li><code>index.html</code>: home</li>
+    <li><code>features.html</code>: full feature list</li>
+    <li><code>pricing.html</code>: redirects to serve-eazy.com/pricing</li>
+    <li><code>about.html</code>, <code>contact.html</code></li>
+    <li><code>styles.css</code>, <code>sitemap.xml</code>, <code>robots.txt</code></li>
+    <li><code>CNAME</code>: www.serve-eazy.com. Do not delete.</li>
+  </ul>
+
+  <h2>App Links Contract</h2>
+  <p>Every page keeps working links to: serve-eazy.com (marketplace), /login, /register, /pricing, /for-vendors, /help. If the app moves a route, update every page here.</p>
+
+  <h2>Rules</h2>
+  <ul>
+    <li>Unique title and description per page, one h1, canonical + OG tags.</li>
+    <li>Update sitemap.xml on every page add or rename.</li>
+    <li>Keep the JSON-LD block on index.html.</li>
+    <li>No build step, no framework, no npm.</li>
+    <li>No em/en dashes in copy; Title Case chrome.</li>
+  </ul>
+
+  <h2>DNS</h2>
+  <p>DNS is at BlueHost. www CNAME points to ydar996.github.io. Apex stays on Vercel and is never touched here.</p>
+</main>
+</body>
+</html>

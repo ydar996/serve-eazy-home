@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ServeEazy Home Site: Developer Handoff</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap" style="padding:3rem 0;">
+  <h1>ServeEazy Home Site: Developer Handoff</h1>
+  <p class="note">Internal page. Noindexed and unlinked on purpose. Share the URL with any developer taking over this site; it contains the full rules.</p>
+
+  <h2>Architecture</h2>
+  <table class="plain">
+    <tr><th>Piece</th><th>Repo</th><th>Hosting</th><th>Domain</th></tr>
+    <tr><td>Marketing site (this)</td><td>ydar996/serve-eazy-home</td><td>GitHub Pages</td><td>www.serve-eazy.com</td></tr>
+    <tr><td>Application + marketplace</td><td>ydar996/ServeEazy</td><td>Vercel</td><td>serve-eazy.com</td></tr>
+    <tr><td>DNS</td><td>n/a</td><td>BlueHost zone editor</td><td>serve-eazy.com zone</td></tr>
+  </table>
+
+  <h2>Constraints</h2>
+  <ul>
+    <li>Static HTML/CSS only. No build step, no framework, no npm, no JS requirement.</li>
+    <li>Pages deploy on push to main in under a minute. A bad edit here can never take the app down; keep it that way.</li>
+    <li>Never delete CNAME. Never link dev-handoff-*.html or readme-*.html from public pages; both stay noindex,nofollow.</li>
+    <li>Update sitemap.xml on every page add/rename/remove. Unique title + description + one h1 per page.</li>
+    <li>Keep the SoftwareApplication JSON-LD on index.html current.</li>
+    <li>House style: no em/en dashes, Title Case labels and headings.</li>
+  </ul>
+
+  <h2>App Link Contract (Must Work On Every Page)</h2>
+  <ul>
+    <li>https://serve-eazy.com : marketplace</li>
+    <li>https://serve-eazy.com/login : sign in</li>
+    <li>https://serve-eazy.com/register : create account</li>
+    <li>https://serve-eazy.com/pricing : pricing</li>
+    <li>https://serve-eazy.com/for-vendors : vendor pitch page in-app</li>
+    <li>https://serve-eazy.com/help, /help/vendors, /help/customers : guides</li>
+  </ul>
+
+  <h2>DNS / Go-Live</h2>
+  <p>BlueHost zone editor: www CNAME = ydar996.github.io. Apex @ records stay pointed at Vercel (216.198.79.x). After DNS resolves, enable Enforce HTTPS in repo Pages settings.</p>
+
+  <h2>Access</h2>
+  <p>Collaborators get this repo only. No app repo, no Vercel, no BlueHost, no database.</p>
+</main>
+</body>
+</html>

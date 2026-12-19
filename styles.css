@@ -1,0 +1,161 @@
+/* ServeEazy marketing site. Plain CSS, no build step. Mobile-first. */
+
+:root {
+  --cream: #fdf8f0;
+  --card: #ffffff;
+  --ink: #2d241c;
+  --clay: #b4562e;
+  --clay-dark: #93411f;
+  --sand: #e8ddcb;
+  --sand-border: #d9cbb2;
+  --muted: #6f6152;
+  --radius: 12px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3, nav, .btn, .tag, footer {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.4rem; }
+p { margin: 0.6rem 0; }
+
+a { color: var(--clay); }
+a:hover { color: var(--clay-dark); }
+
+header.site {
+  border-bottom: 1px solid var(--sand-border);
+  background: var(--cream);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo span { color: var(--clay); }
+
+nav.main { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+nav.main a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
+nav.main a:hover { color: var(--clay); }
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+}
+.btn.primary { background: var(--clay); color: #fff; }
+.btn.primary:hover { background: var(--clay-dark); color: #fff; }
+.btn.ghost { border-color: var(--sand-border); color: var(--ink); background: var(--card); }
+.btn.ghost:hover { border-color: var(--clay); color: var(--clay); }
+
+.hero { padding: 4rem 0 3rem; text-align: center; }
+.hero p.lede { font-size: 1.2rem; max-width: 44rem; margin: 0 auto 1.75rem; color: var(--muted); }
+.hero .actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+
+.tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--clay);
+  border: 1px solid var(--sand-border);
+  border-radius: 999px;
+  padding: 0.2rem 0.8rem;
+  margin-bottom: 1.25rem;
+  background: var(--card);
+}
+
+.grid { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 1.5rem 0; }
+@media (min-width: 640px) { .grid.cols2 { grid-template-columns: 1fr 1fr; } .grid.cols3 { grid-template-columns: 1fr 1fr 1fr; } }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--sand-border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.4rem;
+}
+.card h3 { margin-top: 0; }
+.card p { color: var(--muted); font-size: 0.95rem; }
+
+.checklist { list-style: none; padding: 0; margin: 1rem 0; }
+.checklist li { padding: 0.35rem 0 0.35rem 1.6rem; position: relative; }
+.checklist li::before { content: "\2713"; position: absolute; left: 0; color: var(--clay); font-weight: 700; }
+
+.strip {
+  background: var(--sand);
+  border-top: 1px solid var(--sand-border);
+  border-bottom: 1px solid var(--sand-border);
+  padding: 2.5rem 0;
+  margin: 3rem 0;
+}
+.strip .inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.strip h2 { margin: 0; }
+
+table.plain { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
+table.plain th, table.plain td {
+  text-align: left;
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid var(--sand-border);
+  font-size: 0.95rem;
+  vertical-align: top;
+}
+table.plain th { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 0.85rem; }
+
+footer.site {
+  border-top: 1px solid var(--sand-border);
+  margin-top: 4rem;
+  padding: 2.5rem 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+footer .cols { display: flex; gap: 3rem; flex-wrap: wrap; }
+footer h4 { margin: 0 0 0.6rem; font-size: 0.85rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin: 0.35rem 0; }
+footer a { color: var(--muted); }
+footer a:hover { color: var(--clay); }
+footer .fine { margin-top: 2rem; }
+
+.note {
+  border-left: 3px solid var(--clay);
+  background: var(--card);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 1.25rem 0;
+  font-size: 0.95rem;
+}
