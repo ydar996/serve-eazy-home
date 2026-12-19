@@ -30,7 +30,7 @@ These URLs are contracts. They must keep working on every page (nav and footer):
 - Pricing: `https://serve-eazy.com/pricing`
 - For vendors: `https://serve-eazy.com/for-vendors`
 - Help Center: `https://serve-eazy.com/help`, `/help/vendors`, `/help/customers`
-- Work Chop credit: `https://www.eworkchop.com` + `serve-eazy@eworkchop.com` mailto + `workchop-logo.png` image, at the bottom of every page footer
+- Work Chop credit: `https://www.eworkchop.com` + `support@serve-eazy.com` mailto + `workchop-logo.png` image, at the bottom of every page footer
 
 If the app changes a route, update every page here in the same change.
 
